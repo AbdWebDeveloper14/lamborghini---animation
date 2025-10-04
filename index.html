@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Neon Lamborghini — Night Drive</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="scene">
+    <div class="sky">
+      <div class="stars"></div>
+      <div class="city-layer layer1"></div>
+      <div class="city-layer layer2"></div>
+    </div>
+
+    <div class="road">
+      <div class="lane-markers"></div>
+    </div>
+
+    <div class="car-wrapper">
+      <img id="car" src="lamborghini.png" alt="Lamborghini" />
+      <div class="neon-underglow"></div>
+    </div>
+
+    <div class="controls">
+      <button id="startBtn">Start</button>
+      <button id="stopBtn">Stop</button>
+      <label for="speedRange">Speed</label>
+      <input id="speedRange" type="range" min="0.4" max="2.5" step="0.01" value="1" />
+      <span id="speedVal">10km</span>
+    </div>
+
+    <div class="credit">Neon Lamborghini — Night Drive • Use arrow keys ← → to nudge</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
